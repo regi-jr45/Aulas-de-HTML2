@@ -1,0 +1,47 @@
+<!--Input - uma forma de enviar informações para um
+site, um sistema, um domínio-->
+
+<!--na Tag INPUT podemos usar o autocomplete para facilitar
+o autopreenchimento do input, mas tenho que especificar
+para que serve aquele campo. Ex.: email,endereço e assim entre
+outros 
+
+-O disabled serve para bloquear meu input e não dando acesso
+ para preenchimento, fica desabilitado;
+ Como tambémn posso utilizar o value para colocar um valor no input
+ 
+ -O readonly - deixa apenas como leitura 
+ 
+ -O placeholder serve para aparecer no input um texto enquanto
+não se escreve nada
+
+- Outro ponto para melhorar o entendimento do input
+podemos usar o label, que nos ajudará a melhorar
+o que se deve ser escrito no input , com isso, tem
+que colocar a tag<input> entre a tag <label>
+e dentro da label dizer o que quer na tag input
+ficando assima gora interligados
+
+- Mas existe duas formas de usar a label e a input
+, pode colocar separados mas precisa no input colocar
+um ID e no label um FOR. Iso acaba melhorando
+a semântica para o google, deixando claro qual 
+é a finalidade do 'RUA'. Abaixo um exemplo
+
+-Podemos também usar o AUTOFOCUS, ai ele já inicia 
+o preenchimento e nos outros casos, precisamos clicar 
+dentro do input para escrever -->
+
+<input disabled readonly />
+<br><br>
+
+<label>
+    Rua:
+    <input autocomplete="street-address" placeholder="Digite sua rua" />
+
+</label>
+<br>
+<br>
+
+<laber for="rua">Rua:</laber>
+<input id="rua" autocomplete="street-address" placeholder="Digite sua rua" autofocus />

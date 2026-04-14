@@ -1,0 +1,53 @@
+<!--Input-->
+
+<input type="password" autofocus />
+<br><br>
+<input type="email" autofocus />
+<br><br>
+<label>
+  Vc quer molho extra?
+  <input type="checkbox" autofocus />
+</label>
+<br><br>
+
+<!-- Para o uso do Accept -
+  podemos definir quais tipos de formatos iremos 
+  querer ou usar ou colocar no accept = "video/*"
+  - onde será permitido baixar todos os tipos de 
+  vídeo. audio,imagem, de acordo com o que for definido
+  no código   -->
+<input type="file" multiple accept=".jpeg" />
+<br><br>
+
+<input type="file" multiple accept="video/*" />
+<br><br>
+
+<!-- O numer só permite o 
+ preenchimento no input de números, exceto a letra 'E' pq
+ em algumas fórmulas matemáticas é usada   -->
+<input type="number" autofocus />
+<br><br>
+
+<input type="date" />
+<br><br>
+
+<input type="radio" />
+<br><br>
+<!--Como recurso parao o tipo radio, podemos programar de acordo
+como está abaixo para ser de multipla escolha, e isso
+só pode ser feito pq onome de todos os input é 'redes-0 sociais
+' ai o radio só dá a opção de escolher apenas uma,
+mas caso queira marcar mais de um é só preciso que o 'NAME'
+de cada label seja diferente-->
+<h2>Qual a sua rede social favorita?</h2>
+
+<label for="facebook">Facebook</label>
+<input type="radio" id="facebook" name="redes-sociais" />
+
+
+<label for="instagran">instagran</label>
+<input type="radio" id="instagran" name="redes-sociais" />
+
+
+<label for="facebook">youtube</label>
+<input type="radio" id="youtube" name="redes-sociais" />

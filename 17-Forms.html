@@ -1,0 +1,49 @@
+<!--Forms
+-Capturar daods de entrada
+Input -> Entrada
+
+Action -> Define opara qual url será enviado os dados,
+vazio envioa para o mesma url
+Method
+  - Get
+  -Post
+-->
+<!--Criar formulários  - é necessário colocar um BOTTON
+do tipo submit pq ele irá entender que se deve pegar esses 
+todos os dados preenchidos e enviar, e lembrando, esse botton
+precisa está dentro da tAG FORM( formulário)
+-Metodo GET:envia as infirmnações pela URL
+-Também temos o metodo POST:ele envia os dados escondidos
+- O TYPE RESET: serve para limpar os dados dos inputs
+- Caso queira tmabém anexar um arquivo ou foto,usa-se
+o TYPE="File e na TAG form é necessário colocar um
+ENCTYPE="MULTIPART/FORM-DATA" para informar ao servidor que 
+está sendo anexado um arquivo ou foto, não esquecer disso-->
+
+<form method="get" enctype="multipart/form-data">
+    <h1>Digite seu Endereço:</h1>
+    <label>
+        Rua:
+        <input type="text" name="rua" autocomplete="street-address" />
+    </label>
+
+    <label>
+        Número:
+        <input type="number" name="numero" />
+    </label>
+
+    <label>
+        Email:
+        <input type="email" name="email" />
+    </label>
+
+    <label>
+        Foto
+        <input type="file" name="arquivo" />
+    </label>
+
+    <button type="submit">Enviar Dados</button>
+
+    <button type="reset">LImpar Dados</button>
+
+</form>

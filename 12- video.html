@@ -1,0 +1,31 @@
+<!--Vìdeos em html-->
+
+<!--O recurso CONTROLS - serve para o vídeo ter todos
+os controles de play, pause e assim por diante
+e o controlsList = "nodownload" não permite
+relaizar o download do vídeo, e só reforçando...
+o 'L'do list é maiusculo mesmo-->
+
+<!--Também podemos colocar uma capa para o video,
+ para isso usamos a tag POSTER="", ai se escolhe
+  a imagem e ela será a que vai iniciar o vídeo-->
+
+<!--Outro recurso seria utilizar o <SOURCE> e 
+dentro dele colocar o vídeo pq ai aumenta as 
+possibilidades de recursos do vídeo. Por ex.:
+caso queira colocar mais de um formato de vídeo
+ai vc pode utilizar o source pq ele vai lendo
+todos os formatos até encontar o q seja 
+compatível para apresentar. EX>:
+<source src="./video.mp4">
+<source src="./video.mkv" >
+<source src="./video.mov">-->
+
+<video src="./VID_20250511_040401.mp4" height="505" controls controlsList="nodownload"
+    poster="./IMG_20260222_102130.jpg" muted>
+</video>
+<!--Alguns videos não permitem a utilização 
+ do Autoplay , por conta disso ao atualizar
+ os videos não iniciam, ai como recurso 
+ usa-se o MUTED para iniciar mudo e ai eles 
+ liberam iniciar o video -->
